@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  background: #FEFCF8;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-color-scheme: dark) {
+  html, body { background: #FEFCF8 !important; color: #2A2118 !important; }
+}
+
+/* ── Ticker animation ── */
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.animate-ticker { animation: ticker 25s linear infinite; }
+
+/* ── Blob morph ── */
+@keyframes morph {
+  0%,100% { border-radius: 62% 38% 54% 46% / 48% 52% 48% 52%; }
+  33%     { border-radius: 48% 52% 38% 62% / 52% 48% 62% 38%; }
+  66%     { border-radius: 54% 46% 62% 38% / 38% 62% 46% 54%; }
+}
+.animate-morph { animation: morph 12s ease-in-out infinite; }
+
+/* ── Float animations ── */
+@keyframes float1 { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-16px)} }
+@keyframes float2 { 0%,100%{transform:translateY(0)} 50%{transform:translateY(12px)}  }
+@keyframes float3 { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+.animate-float1 { animation: float1 8s  ease-in-out infinite; }
+.animate-float2 { animation: float2 10s ease-in-out infinite; }
+.animate-float3 { animation: float3 9s  ease-in-out infinite; }
+
+/* ── Fade-up entrance ── */
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(20px); }
+  to   { opacity:1; transform:none; }
+}
+.animate-fadeUp-1 { opacity:0; animation: fadeUp .9s .2s forwards; }
+.animate-fadeUp-2 { opacity:0; animation: fadeUp .9s .35s forwards; }
+.animate-fadeUp-3 { opacity:0; animation: fadeUp .9s .5s forwards; }
+.animate-fadeUp-4 { opacity:0; animation: fadeUp .9s .65s forwards; }
+.animate-fadeUp-5 { opacity:0; animation: fadeUp .9s .8s forwards; }
+
+/* ── Scroll reveal ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .7s cubic-bezier(.4,0,.2,1), transform .7s cubic-bezier(.4,0,.2,1);
+}
+.reveal.visible { opacity:1; transform:none; }
+.reveal-d1 { transition-delay: .1s; }
+.reveal-d2 { transition-delay: .2s; }
+.reveal-d3 { transition-delay: .3s; }
+
+/* ── Fresha widget overrides ── */
+.fresha-btn-custom { all: unset; cursor: pointer; }

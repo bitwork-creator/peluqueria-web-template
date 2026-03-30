@@ -1,0 +1,53 @@
+# Node modules
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# PNPM store
+.pnp/
+.pnpm-store/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Tailwind generated files (si los hay)
+dist/
+build/
+
+# MacOS
+*.DS_Store
+
+# Optional npm cache
+.npm/
+
+# Optional eslint cache
+.eslintcache
+
+# Optional Next.js telemetry
+.next/telemetry.json
+
+# Optional JetBrains IDE files
+*.iml
