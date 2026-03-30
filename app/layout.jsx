@@ -19,7 +19,7 @@ export default function RootLayout({ children }) {
           ── FRESHA WIDGET SCRIPT ──────────────────────────────────────────
           Reemplaza YOUR_FRESHA_SLUG con el slug real de Amparo en Fresha.
           Lo encuentras en: Fresha Business > Reservas online > Widget
-          Ejemplo: si tu URL es fresha.com/book-now/amparo-garcia-xxx
+          Ejemplo: si tu URL es fresha.com/book-now/nombre-xxx
                    el slug es amparo-garcia-xxx
           ──────────────────────────────────────────────────────────────────
         */}

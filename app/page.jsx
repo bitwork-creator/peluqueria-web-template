@@ -6,6 +6,7 @@ import Strip       from '../components/Strip'
 import { About, Services, Testimonials } from '../components/Sections'
 import Booking     from '../components/Booking'
 import Footer      from '../components/Footer'
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 export default function Home() {
   useScrollReveal()
@@ -14,6 +15,7 @@ export default function Home() {
     <>
       <Navbar />
       <main>
+        <SpeedInsights />
         <Hero />
         <Strip />
         <About />

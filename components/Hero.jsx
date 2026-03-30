@@ -46,7 +46,7 @@ export default function Hero() {
           {[
             { icon: '🌿', text: '100% Vegana' },
             { icon: '⭐', text: '5.0 · Top Rated 2025' },
-            { icon: '📍', text: 'Sant Marcelí, 8 · València' },
+            { icon: '📍', text: 'Dirección · València' },
           ].map((b) => (
             <div
               key={b.text}
